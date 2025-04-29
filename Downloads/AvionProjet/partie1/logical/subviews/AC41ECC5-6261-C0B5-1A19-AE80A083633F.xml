@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="AC41ECC5-6261-C0B5-1A19-AE80A083633F">
+<createdBy>saad</createdBy>
+<modifiedBy>saad</modifiedBy>
+<createdTime>2025-04-29 01:32:46 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="0E682E56-7510-75E2-BC00-F73D3F8D2D68" otype="Entity" vid="B53E6CB8-8EAD-108E-91F9-96C6256AB382">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="62" y="65" width="149" height="224"/>
+</OView>
+</objectViews>
+</Diagram>

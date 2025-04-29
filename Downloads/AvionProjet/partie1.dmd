@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="partie1" id="3403C49E-DC20-DCF9-F851-9EE6D641BFF0" version="3.5">
+<createdBy>saad</createdBy>
+<createdTime>2025-04-29 01:31:54 UTC</createdTime>
+<ownerDesignName>partie1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>3403C49E-DC20-DCF9-F851-9EE6D641BFF0</designId>
+</OSDM_Design>
