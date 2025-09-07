@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="63E05415-ED5A-B9D3-9BD0-986CBDE1FFBD" name="Compte_courant">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:08:49 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_compte_courant" id="73BE9F9D-0A9B-9338-8D2A-E3D6BE15BAAD">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:12:55 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="limite" id="1D845EDA-45BA-6EEE-E28D-2B15259C1DA3">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:13:49 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="solde" id="A5B201B9-08F5-08AE-08E6-CF4D52AF7FD0">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:14:30 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="date_creation" id="3CB3A31C-4886-6358-6461-E3534603FEA0">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:17:31 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_utilisateur" id="306FC435-12A8-03D4-BC0C-4C3B04E53232">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:18:33 UTC</createdTime>
+<generatorID>92563FD2-6179-4C89-7C79-1BF96CA3A5C0</generatorID>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<referedAttribute>C296C563-C2C1-BA63-9FAF-9984E7C7949B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3D622C20-9E1E-9F74-CAD8-8B6E7D7265B8" name="Compte_courant PK">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:13:42 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>73BE9F9D-0A9B-9338-8D2A-E3D6BE15BAAD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

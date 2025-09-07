@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A8869CC6-C264-DD2E-10A8-6A2C0A28D8AC" name="transactions_entre_comptes">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:28:32 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_transaction" id="45383A77-8E00-621B-827A-F5CB9026EFD5">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:28:43 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="montant" id="6ABD370C-C3BE-A129-EE17-516BDAF75106">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:29:04 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="date_creation" id="3828658E-51D1-387F-D098-DA8F47372F27">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:29:43 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="compte_donneur" id="B8579C17-B92C-FB57-EE10-076E0E8B774F">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:30:06 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="compte_receveur" id="5FC59A7E-EBCC-43F3-A72C-EE2311208258">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:30:41 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_utilisateur" id="F74AADCB-A3ED-1476-C7A8-442DAB997C54">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:31:10 UTC</createdTime>
+<generatorID>39E85298-01FC-E37E-F7EA-B4B388A89403</generatorID>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<referedAttribute>C296C563-C2C1-BA63-9FAF-9984E7C7949B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="06FAD0D2-D723-523E-1E2D-972DCC1F6218" name="transactions_entre_comptes PK">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:28:50 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>45383A77-8E00-621B-827A-F5CB9026EFD5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

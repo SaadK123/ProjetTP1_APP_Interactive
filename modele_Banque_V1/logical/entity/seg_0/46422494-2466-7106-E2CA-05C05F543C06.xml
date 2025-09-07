@@ -1,0 +1,148 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="46422494-2466-7106-E2CA-05C05F543C06" name="Utilisateur">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 22:14:11 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_utilisateur" id="C296C563-C2C1-BA63-9FAF-9984E7C7949B">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 22:15:46 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nom" id="8B1E6A6A-E84E-7587-DC8F-9EEADCCDCDC5">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 22:15:58 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>125</dataTypeSize>
+<ownDataTypeParameters>125,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prenom" id="3ADCBF85-47AA-5700-FB60-FC37CFD96DC6">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 23:09:14 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>125</dataTypeSize>
+<ownDataTypeParameters>125,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="date_creation" id="843F29CD-65B8-2C6C-AD0F-76CBA995CCC5">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 23:09:47 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="adresse_courriel" id="B21B4106-33E3-2A70-0D26-13317AF1E03A">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 23:11:21 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>125</dataTypeSize>
+<ownDataTypeParameters>125,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="password" id="79479168-1E19-E84F-6B8A-44B1EF5643E5">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 23:17:09 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>32</dataTypeSize>
+<ownDataTypeParameters>32,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="adresse_maison" id="6E5DCC39-C61C-5056-A1AA-8449806E15C0">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 23:17:38 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>126</dataTypeSize>
+<ownDataTypeParameters>126,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="date_naissance" id="067CD9C5-660D-0145-B6BF-569A18873E7B">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:06:44 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_compte_famille" id="EBD1DCC7-6E84-151E-5BF6-3CDC58F7DFC0">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 00:22:51 UTC</createdTime>
+<generatorID>3A121265-C0D5-5400-7A79-6D90396C039F</generatorID>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>92669C40-5BF5-2BB7-1164-46CF6EC863DC</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5D9B2050-BDE6-1830-D639-331B7EE8B69A" name="Utilisateur PK">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 22:16:05 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<engineerTo>
+<item key="E0DC4744-FD5A-B397-F27D-BC03E36A533E" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C296C563-C2C1-BA63-9FAF-9984E7C7949B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

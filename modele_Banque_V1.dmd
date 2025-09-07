@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="modele_Banque_V1" id="9932FE0E-8AD5-C7AA-AE8E-2F862F05D7D4" version="3.5">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-06 22:13:40 UTC</createdTime>
+<ownerDesignName>modele_Banque_V1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>9932FE0E-8AD5-C7AA-AE8E-2F862F05D7D4</designId>
+</OSDM_Design>
