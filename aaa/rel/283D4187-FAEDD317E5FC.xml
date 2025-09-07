@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="283D4187-A9A9-C6CB-DF1E-FAEDD317E5FC" mainViewID="1095BF03-F943-4C65-936A-B06D23CC2D1E">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 01:45:42 UTC</createdTime>
+<ownerDesignName>aaa</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>32076570-2523-435C-2E92-BF29817DFF70</selectedRDBMSSite>
+</relationalModel>
