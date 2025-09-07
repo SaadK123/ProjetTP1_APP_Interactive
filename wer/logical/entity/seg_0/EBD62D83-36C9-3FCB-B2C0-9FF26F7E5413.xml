@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="EBD62D83-36C9-3FCB-B2C0-9FF26F7E5413" name="Entity_1">
+<createdBy>saad</createdBy>
+<createdTime>2025-09-07 01:34:39 UTC</createdTime>
+<ownerDesignName>wer</ownerDesignName>
+<engineerTo>
+<item key="E31333CD-2CDD-56FC-3C9A-F38F3709777E" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+</Entity>
